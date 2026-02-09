@@ -1,0 +1,13 @@
+# Core training/inference stack (as used in your Colab notebook)
+unsloth
+trl
+peft
+accelerate
+bitsandbytes
+transformers
+datasets
+torch
+
+# Common utilities
+numpy
+tqdm
